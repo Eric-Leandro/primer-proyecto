@@ -1,0 +1,10 @@
+FUNCIONALIDAD: REGISTRO DE USUARIOS
+
+Campos:
+- Nombre
+- Correo electrónico
+- Contraseña
+
+Validaciones:
+- Todos los campos son obligatorios.
+- El correo debe tener un formato válido.
